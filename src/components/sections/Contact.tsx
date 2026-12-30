@@ -5,7 +5,7 @@ import { motion } from "framer-motion";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { z } from "zod";
-import { FiMail, FiLinkedin, FiGithub, FiSend, FiCheckCircle } from "react-icons/fi";
+import { FiMail, FiPhone, FiLinkedin, FiGithub, FiSend, FiCheckCircle } from "react-icons/fi";
 import Button from "@/components/ui/Button";
 import { cn } from "@/lib/utils";
 
@@ -24,6 +24,12 @@ const contactLinks = [
     label: "Email",
     value: "mas.ilhamramdani@gmail.com",
     href: "mailto:mas.ilhamramdani@gmail.com",
+  },
+  {
+    icon: <FiPhone size={20} />,
+    label: "Phone",
+    value: "+62 821-2453-0097",
+    href: "tel:+6282124530097",
   },
   {
     icon: <FiLinkedin size={20} />,

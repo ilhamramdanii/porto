@@ -147,7 +147,7 @@ export const projects: Project[] = [
     title: "Clothing E-Commerce Platform",
     subtitle: "Next.js + Midtrans Payment Gateway",
     description:
-      "Full-featured e-commerce web app for a clothing brand: product catalog, cart management, complete order flow, and Midtrans payment gateway for Indonesian payment methods. Includes an admin dashboard with sales analytics built using Recharts.",
+      "A complete online store for a clothing brand featuring product catalog, shopping cart, order flow, automated payments via Midtrans, and an admin sales analytics dashboard built with Recharts.",
     role: "Sole developer",
     techStack: [
       "Next.js 15",
@@ -176,7 +176,7 @@ export const projects: Project[] = [
     title: "Self Service Ordering System",
     subtitle: "QR-code & Real-time Kitchen Updates",
     description:
-      "A QR-code based self-ordering system for restaurants: customers scan a table QR, browse the menu, and place orders that update the kitchen and cashier in real-time via Server-Sent Events (SSE). Includes an admin panel with Excel export for sales reporting.",
+      "A table QR-code self-ordering platform for restaurants connected in real-time via Server-Sent Events (SSE) to the admin, kitchen, and cashier panels. Customers scan a QR code at their table, browse the menu, and place orders that update operations instantaneously.",
     role: "Sole developer",
     techStack: [
       "Next.js",
@@ -207,7 +207,7 @@ export const projects: Project[] = [
     title: "Personal Finance Tracker — PWA",
     subtitle: "Offline-first with IndexedDB",
     description:
-      "A bilingual (EN/ID) Progressive Web App for tracking personal finances: works fully offline using IndexedDB via Dexie.js with a service worker. Supports transaction import/export via CSV and visual spending breakdowns with Recharts.",
+      "A bilingual (EN/ID) personal finance tracker Progressive Web App that works fully offline via IndexedDB (Dexie.js), with CSV import/export and monthly spending charts built with Recharts.",
     role: "Sole developer",
     techStack: [
       "Next.js",

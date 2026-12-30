@@ -52,9 +52,9 @@ export default function About() {
             {/* Quick info badges */}
             <div className="flex flex-wrap gap-3 justify-center md:justify-start">
               {[
-                { icon: <FiMapPin />, text: "Bandung, Indonesia" },
+                { icon: <FiMapPin />, text: "Cianjur, Indonesia" },
+                { icon: <FiCode />, text: "Aviation & Enterprise" },
                 { icon: <FiCode />, text: "Healthcare Tech" },
-                { icon: <FiCode />, text: "System Integrator" },
                 { icon: <FiBook />, text: "Open to Collaborate" },
               ].map(({ icon, text }) => (
                 <div
@@ -78,20 +78,20 @@ export default function About() {
           >
             <div className="space-y-4">
               <p className="text-gray-600 dark:text-gray-400 leading-relaxed text-lg">
-                My curiosity started with a simple question:{" "}
-                <span className="text-blue-600 dark:text-blue-400 font-medium italic">
-                  why do people still fill out paper forms when computers exist?
+                I&apos;m a Fullstack Developer experienced in building and maintaining production web systems across{" "}
+                <span className="text-blue-600 dark:text-blue-400 font-medium">
+                  aviation, healthcare, and pharmaceutical
                 </span>{" "}
-                That question sent me down a rabbit hole of building things — first small scripts, then full systems, and now production-grade software used by real hospital staff every day.
+                sectors — turning manual workflows and legacy bottlenecks into reliable, secure software.
               </p>
               <p className="text-gray-600 dark:text-gray-400 leading-relaxed">
-                I gravitate toward complex, real-world problems — the kind where a well-designed system can genuinely save someone hours of frustrating manual work. My stack leans heavily on{" "}
-                <strong className="text-gray-900 dark:text-white">Next.js</strong> and{" "}
-                <strong className="text-gray-900 dark:text-white">Node.js</strong> for production systems, with{" "}
-                <strong className="text-gray-900 dark:text-white">Go</strong> for performance-critical backends. I believe clean architecture matters as much as working code.
+                My core stack covers{" "}
+                <strong className="text-gray-900 dark:text-white">TypeScript, Next.js, NestJS, Node.js</strong>, and{" "}
+                <strong className="text-gray-900 dark:text-white">PHP (Laravel, CodeIgniter)</strong>, alongside{" "}
+                <strong className="text-gray-900 dark:text-white">MySQL, SQL Server, and PostgreSQL</strong>. I work comfortably on enterprise applications, API integration, performance tuning, and application security hardening.
               </p>
               <p className="text-gray-600 dark:text-gray-400 leading-relaxed">
-                Outside of coding, I care about communication as much as clean commits. I&apos;ve worked directly with hospital stakeholders, cross-division teams, and startup investors — so I know how to translate technical ideas into plain language. Currently open to full-time roles, freelance projects, or technical collaborations.
+                I&apos;m involved across the full software development lifecycle — from requirements analysis and solution design to implementation, UAT testing, and production deployment. Outside of code, I care deeply about clear communication with stakeholders and cross-functional teams.
               </p>
             </div>
 

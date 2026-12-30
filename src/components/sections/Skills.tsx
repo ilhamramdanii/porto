@@ -8,6 +8,7 @@ import {
   SiAndroid, SiKotlin,
   SiPostman, SiGit, SiLinux, SiTensorflow, SiWhatsapp, SiGoogle, SiGo, SiFlutter,
 } from "react-icons/si";
+import { FiCode, FiDatabase, FiLayers, FiServer, FiShield, FiZap } from "react-icons/fi";
 import { skills, skillTiers } from "@/data/skills";
 
 const iconMap: Record<string, React.ReactElement> = {
@@ -36,6 +37,12 @@ const iconMap: Record<string, React.ReactElement> = {
   SiWhatsapp: <SiWhatsapp />,
   SiGo: <SiGo />,
   SiFlutter: <SiFlutter />,
+  FiCode: <FiCode />,
+  FiDatabase: <FiDatabase />,
+  FiLayers: <FiLayers />,
+  FiServer: <FiServer />,
+  FiShield: <FiShield />,
+  FiZap: <FiZap />,
 };
 
 const tierAccent = {
@@ -95,7 +102,7 @@ export default function Skills() {
                       className="flex items-center gap-2.5 px-4 py-2.5 rounded-xl bg-gray-50 dark:bg-neutral-900 border border-gray-200 dark:border-neutral-800 hover:border-blue-300 dark:hover:border-blue-700 hover:shadow-md hover:shadow-blue-500/5 transition-all duration-200 cursor-default group"
                     >
                       <span className="text-xl text-gray-500 dark:text-gray-400 group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors">
-                        {iconMap[skill.icon]}
+                        {iconMap[skill.icon] ?? <FiCode />}
                       </span>
                       <span className="text-sm font-semibold text-gray-700 dark:text-gray-300 group-hover:text-gray-900 dark:group-hover:text-white transition-colors">
                         {skill.name}

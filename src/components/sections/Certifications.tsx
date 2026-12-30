@@ -20,7 +20,7 @@ export default function Certifications() {
             <FiAward className="text-blue-600 dark:text-blue-400" size={24} />
           </div>
           <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 dark:text-white">
-            Licenses & Certifications
+            Certifications & Awards
           </h2>
         </motion.div>
 

@@ -2,19 +2,32 @@ import { Skill } from "@/types";
 
 export const skills: Skill[] = [
   // Primary Stack
+  { name: "TypeScript", icon: "SiTypescript", level: "primary" },
   { name: "Next.js", icon: "SiNextdotjs", level: "primary" },
+  { name: "NestJS", icon: "FiServer", level: "primary" },
   { name: "Node.js", icon: "SiNodedotjs", level: "primary" },
-  { name: "MySQL", icon: "SiMysql", level: "primary" },
+  { name: "PHP", icon: "SiPhp", level: "primary" },
   { name: "PostgreSQL", icon: "SiPostgresql", level: "primary" },
+  { name: "MySQL", icon: "SiMysql", level: "primary" },
+  { name: "SQL Server", icon: "FiDatabase", level: "primary" },
   { name: "REST API", icon: "SiPostman", level: "primary" },
-  { name: "VPS Linux", icon: "SiLinux", level: "primary" },
+  { name: "Linux VPS", icon: "SiLinux", level: "primary" },
 
   // Proficient
+  { name: "React.js", icon: "SiReact", level: "proficient" },
+  { name: "Angular", icon: "FiLayers", level: "proficient" },
   { name: "Laravel", icon: "SiLaravel", level: "proficient" },
-  { name: "Express", icon: "SiExpress", level: "proficient" },
-  { name: "TypeScript", icon: "SiTypescript", level: "proficient" },
+  { name: "CodeIgniter", icon: "FiCode", level: "proficient" },
+  { name: "Express.js", icon: "SiExpress", level: "proficient" },
+  { name: "JavaScript", icon: "SiJavascript", level: "proficient" },
   { name: "Tailwind CSS", icon: "SiTailwindcss", level: "proficient" },
-  { name: "Android/Kotlin", icon: "SiAndroid", level: "proficient" },
+  { name: "Prisma", icon: "FiDatabase", level: "proficient" },
+  { name: "Keycloak", icon: "FiShield", level: "proficient" },
+  { name: "LDAP", icon: "FiShield", level: "proficient" },
+  { name: "Socket.io", icon: "FiZap", level: "proficient" },
+  { name: "WhatsApp API", icon: "SiWhatsapp", level: "proficient" },
+  { name: "Git", icon: "SiGit", level: "proficient" },
+  { name: "Kotlin", icon: "SiKotlin", level: "proficient" },
   { name: "Python", icon: "SiPython", level: "proficient" },
 
   // Exploring

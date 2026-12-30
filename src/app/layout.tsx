@@ -20,24 +20,31 @@ const syne = Syne({
 });
 
 export const metadata: Metadata = {
-  title: "M Ilham Ramdani – Fullstack Developer & Web System Integrator",
+  title: "M. Ilham Ramdani, S.Kom. – Fullstack Developer & Web System Integrator",
   description:
-    "Fullstack Developer focused on digitizing business processes, healthcare systems, and enterprise API integration.",
+    "Fullstack Developer experienced in building, optimizing, and securing production web systems across aviation, healthcare, and pharmaceutical sectors.",
   keywords: [
     "Fullstack Developer",
     "Web Developer",
-    "Laravel",
+    "TypeScript",
     "Next.js",
+    "NestJS",
     "Node.js",
+    "Angular",
+    "Laravel",
+    "CodeIgniter",
+    "PostgreSQL",
+    "SQL Server",
+    "MySQL",
     "Indonesia",
-    "Bandung",
+    "Cianjur",
     "M Ilham Ramdani",
   ],
-  authors: [{ name: "M Ilham Ramdani" }],
+  authors: [{ name: "M. Ilham Ramdani" }],
   openGraph: {
-    title: "M Ilham Ramdani – Fullstack Developer",
+    title: "M. Ilham Ramdani, S.Kom. – Fullstack Developer",
     description:
-      "Building systems for healthcare, industry, and enterprise — DMS, risk management, and API integration.",
+      "Building, optimizing, and securing production web systems across aviation, healthcare, and pharmaceutical sectors.",
     type: "website",
     locale: "en_US",
   },

@@ -81,7 +81,7 @@ export default function Hero() {
           className="max-w-3xl mx-auto space-y-4 mb-10"
         >
           <p className="text-xl sm:text-2xl text-gray-600 dark:text-gray-400 font-medium leading-relaxed">
-            I build systems that make hospitals run smoother, businesses move faster and actually make people&apos;s lives easier.
+            I build and optimize production web systems across aviation, healthcare, and pharmaceutical sectors — from enterprise integration to application security.
           </p>
         </motion.div>
 
@@ -114,7 +114,7 @@ export default function Hero() {
         >
           {[
             { value: "10+", label: "Production systems built" },
-            { value: "2", label: "BUMN & hospital clients" },
+            { value: "3", label: "Aviation, healthcare & pharma sectors" },
             { value: "Top 200", label: "of 18,000+ at IDT 2022" },
           ].map((stat, i) => (
             <div
